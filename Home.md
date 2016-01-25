@@ -1,5 +1,6 @@
-Some key design documents on mass participatory design, decision making and creative innovation:
 
+
+## Prior Mass Participatory Innovation Project Documentation  
 
 * Mass-Scale Creative Design and Innovation Factories: https://github.com/CIVICS/civics-site/blob/gh-pages/Projects/MassScaleCollaboration/0_DesignConcept/Mass-Scale%20Creative%20Design%20and%20Innovation%20Factories%20_%20DazzaGreenwood.pdf
 
@@ -21,4 +22,8 @@ https://github.com/CIVICS/civics-site/blob/gh-pages/Projects/MassScaleCollaborat
 * How to Participate and Contribute Online: https://github.com/CIVICS/civics-site/blob/gh-pages/Projects/MassScaleCollaboration/0_DesignConcept/How%20to%20Participate%20and%20Contribute%20Online%20_%20LegalHackathon.pdf
 
 * Cloud Service Integration Jam: https://github.com/CIVICS/civics-site/blob/gh-pages/Projects/MassScaleCollaboration/0_DesignConcept/Collaborative%20Cloud%20Services%20Integration%20Jam%20_%20eCitizen.MIT.pdf and https://github.com/CIVICS/civics-site/blob/gh-pages/Projects/MassScaleCollaboration/0_DesignConcept/Cloud%20Flow%20Integration%20_%20DazzaGreenwood.pdf 
+
+## Smart Contract and Ethereum Resources
+
+* Partly frontend decentralized computing with Ethereum: https://github.com/Firescar96/Flare
  
