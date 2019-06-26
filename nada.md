@@ -1,1 +1,0 @@
-Ultimately, what we want to get back from ATTOM is the owner info for each of the parcels asked for rather than all parcels owned by each landowner.
